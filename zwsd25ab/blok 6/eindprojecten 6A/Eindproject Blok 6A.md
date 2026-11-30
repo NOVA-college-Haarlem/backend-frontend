@@ -17,6 +17,35 @@ De docent wijst je één thema toe. De technische eisen zijn voor alle thema's *
 
 > Inloggen (H8) heb je nog niet gehad. In dit project is het beheergedeelte daarom nog **voor iedereen open**. Dat is goed zo.
 
+## Verdeling (30 november 2026)
+
+### Theater
+
+- Xiang
+- Koray
+- Aaliyan
+- Menno
+
+## Tuincentrum
+
+- Mateusz
+- Asim
+- Rens
+- Geert
+
+## Recepten
+
+- Majd
+- Benett
+- Demelsa
+
+## Bijbanen
+
+- Stefan
+- Kai-yi
+- Marko
+- Zakariya
+
 ## 🗓️ Planning van de week
 
 | Dag | Wat |
