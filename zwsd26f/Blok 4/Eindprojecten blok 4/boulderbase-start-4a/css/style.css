@@ -1,0 +1,345 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #1a1a2e;
+}
+
+/* ---------- Header + navigatie ---------- */
+
+header {
+    background-color: #1a1a2e;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav {
+    margin-left: auto;
+}
+
+nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #ff6b35;
+    text-decoration: underline;
+}
+
+#dark-mode-toggle {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+#dark-mode-toggle:hover,
+#dark-mode-toggle:focus {
+    background-color: white;
+    color: #1a1a2e;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+    background-color: #ff6b35;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 38px;
+}
+
+.hero p {
+    color: white;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.knop-hero {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+.knop-hero:hover,
+.knop-hero:focus {
+    background-color: white;
+    color: #1a1a2e;
+}
+
+/* ---------- Lessen (index.php en voordelig.php) ---------- */
+
+.lessen {
+    padding: 40px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.lessen h2 {
+    font-size: 22px;
+    width: 100%;
+    text-align: center;
+}
+
+.filters {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.filters a {
+    color: #1a1a2e;
+    border: 1px solid #1a1a2e;
+    padding: 6px 14px;
+    text-decoration: none;
+}
+
+.filters a:hover,
+.filters a:focus {
+    background-color: #ff6b35;
+    border-color: #ff6b35;
+    color: white;
+}
+
+.aantal {
+    width: 100%;
+    text-align: center;
+    color: #444444;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    width: 280px;
+    padding: 15px;
+}
+
+.card h3 {
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 16px;
+    color: #444444;
+    margin: 8px 0;
+}
+
+.knop-card {
+    background-color: #ff6b35;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 5px;
+}
+
+.knop-card:hover,
+.knop-card:focus {
+    background-color: #1a1a2e;
+}
+
+/* ---------- Abonnementen ---------- */
+
+#abonnementen {
+    background-color: #f4f4f4;
+    padding: 40px 20px;
+}
+
+#abonnementen h2 {
+    font-size: 22px;
+}
+
+.plan {
+    background-color: white;
+    border: 1px solid #dddddd;
+    width: 280px;
+    display: inline-block;
+    margin: 10px;
+    padding: 15px;
+}
+
+.plan h3 {
+    font-size: 18px;
+}
+
+.plan p {
+    font-size: 16px;
+    color: #444444;
+    margin: 8px 0;
+}
+
+.knop-plan {
+    background-color: #1a1a2e;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.knop-plan:hover,
+.knop-plan:focus {
+    background-color: #ff6b35;
+}
+
+/* ---------- Detailpagina ---------- */
+
+#les-detail {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+#les-detail h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+}
+
+#les-detail p {
+    color: #444444;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.detail-gegevens {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 10px 20px;
+    border: 1px solid #dddddd;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+.detail-gegevens dt {
+    font-weight: bold;
+}
+
+.detail-gegevens dd {
+    color: #444444;
+}
+
+.knop-terug {
+    background-color: #ff6b35;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.knop-terug:hover,
+.knop-terug:focus {
+    background-color: #1a1a2e;
+}
+
+/* ---------- Footer + contactformulier ---------- */
+
+footer {
+    background-color: #1a1a2e;
+    padding: 30px 20px;
+    text-align: center;
+}
+
+footer p {
+    color: white;
+    margin: 5px;
+}
+
+.contact-form {
+    max-width: 400px;
+    margin: 25px auto 0;
+    text-align: left;
+}
+
+.contact-form label {
+    display: block;
+    color: white;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 8px;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.contact-form textarea {
+    min-height: 100px;
+}
+
+.contact-form button {
+    background-color: #ff6b35;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+.contact-form button:hover,
+.contact-form button:focus {
+    background-color: white;
+    color: #1a1a2e;
+}
+
+/* ---------- Dark mode (aan/uit via js/script.js) ---------- */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #eeeeee;
+}
+
+body.dark-mode .card,
+body.dark-mode .plan,
+body.dark-mode .detail-gegevens {
+    background-color: #1e1e1e;
+    border-color: #333333;
+}
+
+body.dark-mode .card p,
+body.dark-mode .plan p,
+body.dark-mode .aantal,
+body.dark-mode #les-detail p,
+body.dark-mode .detail-gegevens dd {
+    color: #cccccc;
+}
+
+body.dark-mode #abonnementen {
+    background-color: #181818;
+}
+
+body.dark-mode .filters a {
+    color: #eeeeee;
+    border-color: #eeeeee;
+}
