@@ -5,7 +5,7 @@
 ### Algemene Informatie
 - **Doelgroep:** MBO-4 studenten (SE & SD)
 - **Lesduur:** 90 minuten
-- **Voorkennis:** Alles van Week 1-4 (HTML, CSS, horizontale navigatie, semantische HTML)
+- **Voorkennis:** Alles van Week 1-4 (Semantische HTML, CSS)
 - **Tools:** VS Codium, GitHub, Browser
 - **Eindresultaat:** Je eerste website pagina staat live op het internet! 🚀
 
@@ -57,11 +57,11 @@ Na deze les kan de student:
 }
 
 .main-nav a:hover {
-    background-color: #34495e;
+    background-color: darkslategray;
 }
 
 .main-nav a.active {
-    background-color: #3498db;
+    background-color: dodgerblue;
 }
 ```
 
