@@ -1,4 +1,4 @@
-# Week 7: Responsive Design Basics
+# Week 6: Responsive Design Basics
 
 ## Algemene Informatie
 - **Doelgroep:** MBO-4 studenten (SE & SD)

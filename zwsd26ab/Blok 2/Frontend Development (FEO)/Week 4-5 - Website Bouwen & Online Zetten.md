@@ -1,6 +1,6 @@
 # Frontend Ontwikkeling - Blok 2
 
-## Week 5: Website Bouwen & Online Zetten
+## Week 4 en 5: Website Bouwen & Online Zetten
 
 ### Algemene Informatie
 - **Doelgroep:** MBO-4 studenten (SE & SD)
@@ -21,8 +21,6 @@ Na deze les kan de student:
 
 ---
 
-## Week 5 (90 minuten)
-
 ### 1. Klassikaal: Horizontale Navigatie (15 min)
 
 **Live Demo - Hoe maak je een horizontaal menu?**
@@ -40,13 +38,35 @@ Na deze les kan de student:
 **CSS - Display inline-block:**
 
 ```css
+html {
+    height: 100%;
+}
+
+body {
+    background-color: darkgreen;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100vh;
+}
+
+body>* {
+    padding: 1rem;
+}
+
+main {
+    flex: 1;
+}
+
 .main-nav ul {
     list-style: none;
     padding: 0;
 }
 
 .main-nav li {
-    display: inline-block;  /* Items naast elkaar */
+    display: inline-block;
+    /* Items naast elkaar */
 }
 
 .main-nav a {
@@ -61,7 +81,13 @@ Na deze les kan de student:
 }
 
 .main-nav a.active {
-    background-color: dodgerblue;
+    background-color: slategray;
+}
+
+footer {
+    background-color: darkslategray;
+    padding: 20px;
+    text-align: center;
 }
 ```
 
@@ -234,5 +260,3 @@ Elke keer je iets aanpast:
 - [GitHub Pages Guide](https://pages.github.com/)
 - [MDN: Semantic HTML](https://developer.mozilla.org/en-US/docs/Glossary/Semantic_HTML)
 - [CSS Display Property](https://www.w3schools.com/css/css_display_visibility.asp)
-
----

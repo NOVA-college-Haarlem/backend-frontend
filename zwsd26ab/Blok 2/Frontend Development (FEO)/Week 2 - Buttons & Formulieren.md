@@ -204,7 +204,7 @@ Maak buttons met alle states: normal, hover, active, disabled.
 
 **🎮 OEFENING 3: Button & CSS Matching Game (10 min)**
 
-Zie werkblad: `werkblad-button-css-matching.html`
+Zie werkblad: `Documenten/werkblad-button-css-matching.html`
 
 ---
 
