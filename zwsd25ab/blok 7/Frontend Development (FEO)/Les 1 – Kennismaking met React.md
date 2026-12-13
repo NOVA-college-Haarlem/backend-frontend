@@ -11,13 +11,15 @@ Aan het eind van de les kan de student:
 - een `const` maken en gebruiken;
 - een functie en een arrow function schrijven en aanroepen;
 - uitleggen wat een component is;
-- een eerste component in het sjabloon aanpassen en meerdere keren gebruiken.
+- een eerste component in de starter aanpassen en meerdere keren gebruiken;
+- de starter-repo klonen en zijn werk committen en pushen.
 
 ## Voorbereiding docent
 
-- Zet het Vite-sjabloon klaar. Het project is al aangemaakt en `npm install` is al gedaan. Deel het via de leeromgeving.
-- Check of Node en npm werken op de laptops of in het lokaal.
-- Print of deel het JS-spiekbriefje (onderaan dit document).
+- Controleer dat de template-repo klaarstaat: https://github.com/NOVA-college-Haarlem/react-starter. Studenten maken er een eigen repo van en klonen die (zie 50–60 min).
+- Spreek af hoe studenten hun repo noemen (bijvoorbeeld `react-voornaam`) en of die public of private is. Bij private repos moeten studenten jou toevoegen als collaborator, anders kun je hun werk niet bekijken.
+- Check vooraf of Git en Node (versie 20.19+ of 22.12+) werken op de laptops, en of elke student een GitHub-account heeft en kan inloggen.
+- Print of deel het spiekbriefje (onderaan dit document).
 - Optioneel: laat studenten vooraf een korte JS-startcheck doen (10 vragen over variabelen en functies). Zo zie je wie extra hulp nodig heeft.
 - Zoek een Blade-component uit een Laravel-project van de studenten. Je gebruikt die in de opening als vergelijking.
 
@@ -27,9 +29,10 @@ Aan het eind van de les kan de student:
 | --- | --- | --- |
 | 0–10 min | Opening: waarom React? | Klassikaal |
 | 10–25 min | Uitleg JS-bouwstenen | Klassikaal, live coderen |
-| 25–60 min | JS-oefeningen | Zelfstandig, 3 routes |
+| 25–50 min | JS-oefeningen | Zelfstandig, 3 routes |
+| 50–60 min | Eigen repo maken, klonen en starten | Zelfstandig |
 | 60–80 min | Je eerste component | Klassikaal + zelfstandig |
-| 80–90 min | Terugblik en exitticket | Klassikaal + individueel |
+| 80–90 min | Commit, push, terugblik en exitticket | Klassikaal + individueel |
 
 ## 0–10 min: Opening, waarom React?
 
@@ -45,7 +48,7 @@ Laat kort (2 minuten) zien wat ze aan het eind van de serie bouwen: een klein da
 | --- | --- |
 | `<x-groet />` | `<Groet />` |
 | Component staat in `resources/views/components` | Component is een JavaScript-functie |
-| Gegevens geef je mee als attributen | Gegevens geef je mee als props (les 2) |
+| Data geef je mee als attributes | Data geef je mee als props (les 2) |
 
 ## 10–25 min: Uitleg JS-bouwstenen
 
@@ -78,7 +81,7 @@ console.log(dubbel(4));
 
 Laat het verband zien: links van de pijl staat wat erin gaat, rechts wat eruit komt. Arrow functions zie je in React voortdurend terug, dus het is belangrijk dat ze goed zitten.
 
-## 25–60 min: JS-oefeningen
+## 25–50 min: JS-oefeningen
 
 Studenten werken in `oefeningen.js` en kiezen een route. Ze mogen wisselen. Loop rond en laat studenten elkaar helpen.
 
@@ -149,13 +152,38 @@ Doe eerst route 2.
 
 **Klaar als:** beide functies werken en je kunt uitleggen hoe `groetTwee` `groet` gebruikt.
 
+## 50–60 min: Eigen repo maken, klonen en starten
+
+Studenten maken hun eigen repo van de template, klonen die en starten het project. Loop rond: voor veel studenten is dit nog onwennig. Het installeren duurt ongeveer een minuut, dus laat ze dit in één keer afmaken.
+
+**Stap 1.** Ga naar https://github.com/NOVA-college-Haarlem/react-starter. Klik op **Use this template** en kies **Create a new repository**.
+
+**Stap 2.** Kies jezelf als owner en geef de repo een naam, bijvoorbeeld `react-voornaam`. Klik op **Create repository**.
+
+**Stap 3.** Kopieer op de pagina van je nieuwe repo de URL via de groene knop **Code**. Open een terminal in de folder waar je je projecten bewaart en kloon je repo:
+
+```bash
+git clone <url-van-je-eigen-repo>
+```
+
+**Stap 4.** Ga de folder in en installeer de packages:
+
+```bash
+cd <naam-van-je-repo>
+npm install
+```
+
+**Stap 5.** Start het project met `npm run dev`. Open het adres uit de terminal in je browser (meestal `http://localhost:5173`).
+
+**Klaar als:** je ziet de startpagina in je browser.
+
 ## 60–80 min: Je eerste component
 
 Nu gebruiken studenten wat ze net geleerd hebben in React.
 
 **Uitleg (5 min).** Een component is een functie die een stukje pagina teruggeeft. Dat stukje heet JSX. Het lijkt op HTML, maar het is JavaScript. De naam van een component begint altijd met een hoofdletter.
 
-Laat het sjabloon zien en start het met `npm run dev`. Leg `export default App;` nog niet uit. Zeg alleen dat dit erbij hoort en dat je het in les 2 bekijkt.
+Laat de starter zien. Het project draait al (stap 5 hierboven). Leg `export default App;` nog niet uit. Zeg alleen dat dit erbij hoort en dat je het in les 2 bekijkt.
 
 ```jsx
 function Groet() {
@@ -187,8 +215,8 @@ Wijs op drie dingen:
 
 **Opdracht (15 min).**
 
-1. Open het sjabloon en start het project met `npm run dev`.
-2. Pas de tekst in `Groet` aan, bijvoorbeeld met je eigen naam.
+1. Open de folder van je eigen repo in je editor.
+2. Zet de component `Groet` uit de uitleg in `App.jsx` en pas de tekst aan, bijvoorbeeld met je eigen naam.
 3. Zet `<Groet />` drie keer onder elkaar in `App`. Wat zie je?
 4. Schrijf een tweede component, `Afscheid`, als arrow function. Laat die een andere tekst tonen. Gebruik hem ook in `App`.
 
@@ -209,15 +237,25 @@ Handig voor jou als docent. Je kunt er ook een mini-bughunt van maken: geef een 
 | Twee elementen naast elkaar zonder `div` eromheen | Foutmelding over "adjacent JSX elements" | Zet er één element omheen |
 | Tag niet gesloten (`<Groet>` in plaats van `<Groet />`) | Foutmelding over een niet gesloten tag | Schrijf `<Groet />` |
 
-## 80–90 min: Terugblik en exitticket
+## 80–90 min: Commit, push, terugblik en exitticket
 
-**Klassikaal (5 min):**
+**Commit en push (3 min).** Studenten bewaren hun werk in Git. Laat ze dit aan het eind van elke les doen. Een goede commit message zegt wat je hebt gedaan.
+
+```bash
+git add .
+git commit -m "Les 1: eerste component"
+git push
+```
+
+Tip: commit ook tussendoor, bijvoorbeeld zodra een opdracht werkt. Dat is beter dan één grote commit aan het eind.
+
+**Klassikaal (3 min):**
 
 - Wat doet `const`?
 - Wat is het verschil tussen een functie en een arrow function?
 - Wat is een component?
 
-**Exitticket (5 min, individueel, niet beoordeeld):**
+**Exitticket (4 min, individueel, niet beoordeeld):**
 
 1. Schrijf `dubbel` als arrow function.
 2. Wat is een component? Leg het uit in eigen woorden.
@@ -225,7 +263,7 @@ Handig voor jou als docent. Je kunt er ook een mini-bughunt van maken: geef een 
 
 Gebruik de antwoorden om les 2 bij te sturen. Zie je dat veel studenten vastlopen op arrow functions? Begin les 2 dan met een korte herhaling.
 
-## Bijlage: JS-spiekbriefje les 1
+## Bijlage: spiekbriefje les 1
 
 | Onderdeel | Voorbeeld | Uitleg |
 | --- | --- | --- |
@@ -235,3 +273,7 @@ Gebruik de antwoorden om les 2 bij te sturen. Zie je dat veel studenten vastlope
 | Aanroepen | `dubbel(4)` | Voert de functie uit. De haakjes zijn nodig |
 | Component | `function Groet() { return <p>Hoi!</p>; }` | Een functie die een stukje pagina teruggeeft. De naam begint met een hoofdletter |
 | Component gebruiken | `<Groet />` | Zet het stukje op de pagina |
+| Git: ophalen | `git clone <url>` | Haalt een project op |
+| Git: klaarzetten | `git add .` | Zet je wijzigingen klaar |
+| Git: bewaren | `git commit -m "tekst"` | Bewaart je wijzigingen met een korte beschrijving |
+| Git: delen | `git push` | Stuurt je commits naar GitHub |
