@@ -129,7 +129,7 @@ Kies een route. Je mag tussentijds wisselen.
 
 ### Route 1: Basis
 
-1. Maak een bestand `LikeButton.jsx` met de component uit de uitleg.
+1. Maak een bestand `LikeButton.jsx` met de component uit de uitleg. Zet het in dezelfde folder als ProductCard.jsx.
 2. Gebruik `LikeButton` in `ProductCard`. Elke kaart krijgt een eigen like-knop. Test dit.
 3. Zet de producten in een lijst bovenin `ProductList.jsx`, zoals in de uitleg.
 4. Vervang de losse `ProductCard`-componenten door `map()`. Vergeet `key` niet.

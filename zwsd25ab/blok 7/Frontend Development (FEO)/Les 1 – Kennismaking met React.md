@@ -4,7 +4,7 @@
 
 ## Leerdoelen
 
-Deze les heeft bewust weinig nieuwe begrippen: `const`, functies, arrow functions en de eerste component. Props, `import`/`export` en template strings komen later in de serie.
+Deze les heeft bewust weinig nieuwe begrippen: `const`, functies, arrow functions en de eerste component. Props en `import`/`export` komen in les 2. Template strings komen pas in blok 8.
 
 Aan het eind van de les kan de student:
 
@@ -40,7 +40,7 @@ Aan het eind van de les kan de student:
 
 **React lost dit op:** de pagina bestaat uit losse stukjes (componenten). Alleen het stukje dat verandert, wordt bijgewerkt.
 
-Laat kort (2 minuten) zien wat ze aan het eind van de serie bouwen: een klein dashboard met data uit een API. Dat geeft een doel.
+Laat kort (2 minuten) zien wat ze aan het eind van de serie bouwen: een kleine app met data uit een API. Dat geeft een doel.
 
 **Vergelijk met wat ze kennen:**
 

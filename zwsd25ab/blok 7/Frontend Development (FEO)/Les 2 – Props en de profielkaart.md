@@ -139,7 +139,7 @@ Leg nu ook uit wat `export default App;` uit les 1 deed: dat maakt `App` beschik
 
 ## 35–80 min: Opdracht, Mijn profielkaart
 
-**Doel:** je maakt een kaart met informatie over jezelf. In les 3 gebruik je deze kaart opnieuw in een groter overzicht.
+**Doel:** je maakt een kaart met informatie over jezelf. In les 3 leer je hoe je een hele pagina opdeelt in componenten.
 
 Kies een route. Je mag tussentijds wisselen.
 
@@ -168,10 +168,10 @@ Doe eerst route 1. Daarna:
 
 7. Voeg een vierde prop toe, bijvoorbeeld je favoriete game of vak.
 8. Maak een bestand `src/ProfileCard.css` en importeer het bovenin `ProfileCard.jsx`: `import "./ProfileCard.css";`
-9. Geef de `div` de class `card`: `<div className="card">`. Gebruik deze CSS als start:
+9. Geef de `div` de class `profile-card`: `<div className="profile-card">`. CSS geldt voor de hele pagina, dus kies een specifieke naam. Een algemene naam als `card` kan botsen met andere componenten. Gebruik deze CSS als start:
 
 ```css
-.card {
+.profile-card {
   border: 2px solid #333;
   border-radius: 12px;
   padding: 16px;
