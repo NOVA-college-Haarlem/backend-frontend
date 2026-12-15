@@ -33,7 +33,7 @@ form textarea {
 
 #### 1. Formulierelementen zijn eigenwijs
 Bekijk je formulier en beantwoord:
-- Hebben de invoervelden hetzelfde lettertype als de rest van je pagina? Kijk goed, of check het in DevTools → Computed → `font-family`.
+- Hebben de invoervelden hetzelfde lettertype als de rest van je    xx check het in DevTools → Computed → `font-family`.
 - Zijn alle velden even breed?
 - Zie je verschil in hoe de `<select>` eruitziet in Chrome en Firefox?
 
