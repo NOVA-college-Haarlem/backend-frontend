@@ -2,6 +2,7 @@
 
 > **Klassen:** zwsd24ab · zwsd25ab · zwsd25f (25FN) · zwsd26f
 > **Datum:** 10 oktober 2026
+> **Vervolg:** het besluit over blok 3–8 (SQL in blok 3–4, Laravel vanaf blok 5) staat in [Curriculumvoorstel blok 3-8](Curriculumvoorstel%20blok%203-8.md)
 > **Doel:** in kaart brengen wat er nu staat, waar herhaling zit, en hoe we naar een **helikopterview** kunnen: minder regel-voor-regel instructie, meer grote concepten. Studenten werken nu met AI.
 
 ---
