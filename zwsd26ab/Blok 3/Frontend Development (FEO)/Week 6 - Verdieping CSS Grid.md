@@ -1,4 +1,4 @@
-## Week 6: Advanced CSS Grid & Complete Layouts
+## Week 6: Verdieping CSS Grid
 
 ### Leerdoelen
 Na deze les kan de student:
@@ -561,54 +561,16 @@ Maak een Pinterest-achtige layout waar:
 
 ---
 
-### Samenvatting Blok 2: Wat Heb Je Geleerd?
+### Plaats in de leerlijn
 
-**Week 1: Flexbox Basics**
-- display: flex
-- flex-direction
-- justify-content, align-items
-- Horizontale en verticale layouts
+- **Week 3:** kennismaken met Grid en Flexbox en leren wanneer je welk systeem kiest.
+- **Week 4:** de eerste projectweek; pas de kennis uit Week 1–3 toe.
+- **Week 5:** Grid-items positioneren en een galerij maken.
+- **Week 6:** grotere layouts maken met template areas, `auto-fit` en `minmax()`.
+- **Week 7:** interactieve HTML-elementen gebruiken.
+- **Week 8:** de tweede projectweek; pas de kennis uit Week 1–7 toe.
 
-**Week 2: Advanced Flexbox**
-- flex-grow, flex-shrink, flex-basis
-- flex-wrap
-- CSS variabelen
-- Media queries en responsive design
-
-**Week 3: Flexbox Projects**
-- Holy Grail layout
-- Hero sections
-- Complete landing pages
-- Combineren van meerdere flex containers
-
-**Week 4: Portfolio Project**
-- Complete responsive website bouwen
-- Design keuzes maken
-- Code organiseren
-- Presenteren en feedback geven
-
-**Week 5: CSS Grid Basics**
-- display: grid
-- grid-template-columns/rows
-- fr unit
-- gap
-- grid-column, grid-row
-- Positionering met span
-
-**Week 6: Advanced Grid**
-- Grid template areas
-- auto-fit en auto-fill
-- minmax()
-- Grid + Flexbox combineren
-- Complex magazine layouts
-
-**Je kunt nu:**
-✅ Moderne responsive layouts bouwen
-✅ Flexbox en Grid combineren
-✅ Complexe designs implementeren
-✅ Responsive websites maken zonder teveel media queries
-✅ Clean, onderhoudbare code schrijven
-✅ Professional websites bouwen
+Na deze les kunnen studenten onder andere Grid Template Areas en `minmax()` gebruiken en Grid met Flexbox combineren.
 
 ---
 
@@ -657,10 +619,10 @@ Maak een Pinterest-achtige layout waar:
 - Laat voorbeelden zien van echte magazine sites
 - Help met structuur/planning
 
-**Afsluiting Blok 2:**
-- Vier wat ze bereikt hebben!
-- Laat mooie voorbeelden zien aan de klas
-- Preview volgende blok (JavaScript?)
+**Afsluiting van deze les:**
+- Bespreek welke Grid-techniek studenten het meest bruikbaar vonden.
+- Laat enkele layouts zien en bespreek hoe ze zijn opgebouwd.
+- Preview Week 7: interactieve HTML-elementen.
 
 ---
 
@@ -673,4 +635,4 @@ Maak een Pinterest-achtige layout waar:
 - [ ] Studenten kunnen responsive maken met verschillende technieken
 - [ ] Studenten kunnen zelfstandig een magazine-style layout bouwen
 
-**Goed gedaan! Blok 2 is voltooid! 🎉**
+**Goed gedaan! Je hebt CSS Grid verder verdiept.**

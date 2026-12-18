@@ -1,13 +1,13 @@
-# Frontend Ontwikkeling - Blok 2
+# Frontend Ontwikkeling - Blok 3
 
 ## Week 4: Projectweek - Portfolio Website
 
 ### Projectomschrijving
-Deze week gaan studenten een complete, professionele portfolio website bouwen waarin ze alle Flexbox technieken toepassen die ze de afgelopen 3 weken hebben geleerd.
+Deze week bouwen studenten een portfolio website en passen ze de HTML-, CSS-, Grid- en Flexbox-kennis uit de eerste drie weken toe.
 
 ### Leerdoelen
 Na deze week kan de student:
-- Zelfstandig een complete responsive website bouwen met Flexbox
+- Zelfstandig een responsive website bouwen met Grid en Flexbox
 - Een projectplan maken en uitvoeren
 - Design keuzes maken en uitleggen
 - Code organiseren in overzichtelijke bestanden
@@ -22,9 +22,10 @@ Na deze week kan de student:
 **Technisch:**
 - [ ] Volledig responsive (mobile, tablet, desktop met media queries)
 - [ ] Minimaal 4 secties: Header, Hero, Portfolio Items, Footer
-- [ ] Flexbox gebruikt voor alle layouts (geen float, inline-block, etc.)
-- [ ] CSS variabelen voor kleuren en spacing
-- [ ] Minstens 3 breakpoints (mobile, tablet, desktop)
+- [ ] Grid gebruikt voor een layout met rijen en kolommen, zoals de projectkaarten
+- [ ] Flexbox gebruikt voor onderdelen in een rij of kolom, zoals de navigatie
+- [ ] Geen floats of inline-block gebruikt voor layouts
+- [ ] Minstens één media query gebruikt en de website getest op mobiel en desktop
 - [ ] Nette code met goede inspringin en comments
 - [ ] Werkende links (binnen de pagina met #anchors)
 
@@ -37,7 +38,7 @@ Na deze week kan de student:
 - [ ] Footer met copyright info
 
 **Design:**
-- [ ] Consistent kleurenschema (gebruik CSS variabelen)
+- [ ] Consistent kleurenschema
 - [ ] Goede leesbaarheid (contrast, font-sizes)
 - [ ] Hover effecten op links en knoppen
 - [ ] Passende spacing (niet te vol, niet te leeg)
@@ -49,6 +50,7 @@ Na deze week kan de student:
 - [ ] Sticky/fixed header
 - [ ] CSS animaties op hero section
 - [ ] Image gallery met hover effects
+- [ ] CSS variabelen voor kleuren en spacing
 - [ ] Social media links met iconen
 - [ ] "Skills" sectie met visuele elementen
 - [ ] Testimonials/reviews sectie
@@ -114,28 +116,37 @@ portfolio/
 <body>
     <!-- Header -->
     <header class="header">
-        <!-- Later invullen -->
+        <nav class="site-nav" aria-label="Hoofdnavigatie">
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Over mij</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <!-- Later invullen -->
-    </section>
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <!-- Later invullen -->
+        </section>
 
-    <!-- Over Mij -->
-    <section class="about" id="about">
-        <!-- Later invullen -->
-    </section>
+        <!-- Over Mij -->
+        <section class="about" id="about">
+            <!-- Later invullen -->
+        </section>
 
-    <!-- Portfolio -->
-    <section class="portfolio" id="portfolio">
-        <!-- Later invullen -->
-    </section>
+        <!-- Portfolio -->
+        <section class="portfolio" id="portfolio">
+            <!-- Later invullen -->
+        </section>
 
-    <!-- Contact -->
-    <section class="contact" id="contact">
-        <!-- Later invullen -->
-    </section>
+        <!-- Contact -->
+        <section class="contact" id="contact">
+            <!-- Later invullen -->
+        </section>
+    </main>
 
     <!-- Footer -->
     <footer class="footer">
@@ -147,53 +158,14 @@ portfolio/
 
 **Basis CSS template:**
 ```css
-/* ==================== */
-/* CSS Variabelen       */
-/* ==================== */
-:root {
-    /* Kleuren */
-    --primary: #3498db;
-    --secondary: #2ecc71;
-    --dark: #2c3e50;
-    --light: #ecf0f1;
-    --white: #ffffff;
-    --text: #333333;
-
-    /* Spacing */
-    --spacing-sm: 10px;
-    --spacing-md: 20px;
-    --spacing-lg: 40px;
-    --spacing-xl: 80px;
-
-    /* Fonts */
-    --font-main: Arial, sans-serif;
-    --font-size-base: 16px;
-    --font-size-lg: 24px;
-    --font-size-xl: 36px;
-
-    /* Overig */
-    --border-radius: 8px;
-    --transition: all 0.3s ease;
-}
-
-/* ==================== */
-/* Reset & Base         */
-/* ==================== */
 * {
-    margin: 0;
-    padding: 0;
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    font-family: var(--font-main);
-    font-size: var(--font-size-base);
+    margin: 0;
+    font-family: Arial, sans-serif;
     line-height: 1.6;
-    color: var(--text);
 }
 
 /* ==================== */
@@ -212,13 +184,8 @@ body {
 /* Media Queries        */
 /* ==================== */
 
-/* Tablet */
-@media (min-width: 768px) {
-    /* Jouw code hier */
-}
-
-/* Desktop */
-@media (min-width: 1024px) {
+/* Grotere schermen */
+@media (min-width: 700px) {
     /* Jouw code hier */
 }
 ```
@@ -228,7 +195,7 @@ body {
 Studenten beginnen met:
 1. Header met navigatie maken
 2. Hero section opzetten
-3. CSS variabelen aanpassen naar eigen kleuren
+3. Kleuren kiezen en de eerste stijlen toevoegen
 
 **Docent loopt rond en helpt waar nodig.**
 
@@ -246,7 +213,7 @@ Studenten beginnen met:
 **Prioriteiten voor vandaag:**
 1. Alle secties in HTML structuur
 2. Basis CSS styling voor elke sectie
-3. Portfolio items met Flexbox layout
+3. Portfolio items met Grid en de navigatie met Flexbox
 4. Mobile-first CSS schrijven
 
 **Hulp vragen? Dat mag!**
@@ -292,8 +259,7 @@ Studenten beginnen met:
 
 2. **Code Uitleg** (2 min)
    - Open je CSS bestand
-   - Leg uit hoe je Flexbox hebt gebruikt
-   - Laat je CSS variabelen zien
+   - Leg uit waar je Grid en Flexbox hebt gebruikt en waarom
    - Laat een interessante media query zien
 
 3. **Reflectie** (1 min)
@@ -314,10 +280,10 @@ Studenten beginnen met:
 
 | Criterium | Onvoldoende | Voldoende | Goed |
 |-----------|-------------|-----------|------|
-| **Flexbox Gebruik** | Weinig of incorrect Flexbox gebruik | Flexbox correct gebruikt voor layouts | Flexbox slim ingezet, geneste containers |
-| **Responsive Design** | Werkt niet op mobile | Werkt op mobile, tablet, desktop | Perfect responsive met smooth transitions |
-| **Code Kwaliteit** | Rommelige code, geen structuur | Nette code met comments | Zeer nette code, logische structuur, CSS variabelen |
-| **CSS Variabelen** | Niet gebruikt | Basis variabelen voor kleuren | Uitgebreid gebruik voor kleuren, spacing, fonts |
+| **Grid en Flexbox** | Een of beide systemen ontbreken of zijn onjuist gebruikt | Grid voor een rijen-en-kolommenlayout en Flexbox voor een rij of kolom | Beide systemen passend gekozen en gecombineerd |
+| **Responsive Design** | Werkt niet op mobiel | Werkt op mobiel en desktop | Werkt goed op verschillende schermgroottes |
+| **Code Kwaliteit** | Rommelige code, geen structuur | Nette code met comments | Nette code met logische structuur en duidelijke namen |
+| **Semantische HTML** | Veel elementen hebben geen passende betekenis | Gebruikt passende elementen voor de pagina | Structuur is logisch en consequent opgebouwd |
 
 ### Functionaliteit (30%)
 
@@ -394,18 +360,20 @@ Studenten beginnen met:
 }
 ```
 
-### 4. Geen CSS variabelen
+### 4. Layout niet testen op een klein scherm
 ```css
-/* FOUT: Overal hardcoded */
-.header { background: #3498db; }
-.button { background: #3498db; }
-.link { color: #3498db; }
+/* FOUT: Altijd drie kolommen, ook op een smal scherm */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
 
-/* GOED: Met variabelen */
-:root { --primary: #3498db; }
-.header { background: var(--primary); }
-.button { background: var(--primary); }
-.link { color: var(--primary); }
+/* GOED: Pas het aantal kolommen aan */
+@media (max-width: 600px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
 ```
 
 ---
